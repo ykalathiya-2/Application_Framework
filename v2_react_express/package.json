@@ -1,0 +1,13 @@
+{
+  "name": "v2-react-express-chat",
+  "version": "1.0.0",
+  "description": "React + Express + socket.io simple chat served as static files",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2"
+  }
+}
